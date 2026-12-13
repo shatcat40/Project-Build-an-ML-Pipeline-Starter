@@ -145,3 +145,12 @@ mlruns/
 outputs/
 random_forest_dir/
 multirun/
+
+# Generated pipeline files
+/rf_config.json
+/src/basic_cleaning/clean_sample.csv
+
+# Local credentials
+.netrc
+.env.*
+!.env.example
