@@ -6,6 +6,13 @@ to be retrained with the same cadence, necessitating an end-to-end pipeline that
 
 In this project you will build such a pipeline.
 
+## Project Submission Links
+
+- **GitHub Repository:** https://github.com/shatcat40/Project-Build-an-ML-Pipeline-Starter
+- **Weights & Biases Project:** https://wandb.ai/shatlaban/nyc_airbnb
+
+Both projects are publicly accessible for evaluator review.
+
 ## Table of contents
 
 - [Preliminary steps](#preliminary-steps)
